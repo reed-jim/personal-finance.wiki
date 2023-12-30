@@ -2,7 +2,8 @@
 
 **1. Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ**
 
-Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce. Và nếu như mua vàng tích trữ ở thời điểm đó thì đến những năm 2000, giá vàng chỉ loanh quanh ở mức 200 - 350 đô 1 ounce. Tức là đã lỗ khoảng gấp 3 lần so với lúc mua.
+Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce. Và nếu như mua vàng tích trữ ở thời điểm đó thì đến những năm 2000, giá vàng chỉ loanh quanh ở mức 200 - 350 đô 1 ounce. Tức là đã lỗ khoảng gấp 3 lần so với lúc mua và mất $\color{red}{\textsf{20 năm}}$
+ chờ đợi
 
 Dưới đây là ảnh đồ thị giá vàng giai đoạn đó
 
