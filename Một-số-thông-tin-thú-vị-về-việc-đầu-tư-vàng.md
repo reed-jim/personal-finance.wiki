@@ -1,5 +1,11 @@
-* Vàng được coi là tài sản trú ẩn lạm phát, nhưng thực tế không phải lúc nào nó cũng đúng
+Chú thích: **1 ounce vàng = 8,29426 chỉ vàng = 0,829426 lượng vàng = 0,829426 cây vàng**
+
 * Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ
+Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce
+
+
+* Vàng được coi là tài sản trú ẩn lạm phát, nhưng thực tế không phải lúc nào nó cũng đúng
+
 * Vốn hóa của vàng đã quá cao ở thời điểm hiện tại (hơn 13 nghìn 969 tỉ đô)
 * Giá vàng Việt Nam cao gần gấp đôi giá vàng thế giới
 * Có thể mua vàng vật lý (thanh khoản kém hơn) hoặc vàng điện tử
