@@ -1,6 +1,6 @@
 **Chú thích:** 1 ounce vàng = 8,29426 chỉ vàng = 0,829426 lượng vàng = 0,829426 cây vàng
 
-**1. Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ**
+## **1. Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ**
 
 Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce. Và nếu như mua vàng tích trữ ở thời điểm đó thì đến những năm 2000, giá vàng chỉ loanh quanh ở mức 200 - 350 đô 1 ounce. Tức là đã lỗ khoảng gấp 3 lần so với lúc mua và mất $\color{red}{\textbf{20 năm}}$
  chờ đợi
@@ -9,9 +9,17 @@ Dưới đây là ảnh đồ thị giá vàng giai đoạn đó
 
 ![image](https://github.com/reed-jim/personal-finance/assets/93082035/95ec60f6-69a3-4a64-ad5a-995e09df88bf)
 
-* Vàng được coi là tài sản trú ẩn lạm phát, nhưng thực tế không phải lúc nào nó cũng đúng
+## **2. Vàng được coi là tài sản trú ẩn lạm phát, nhưng thực tế không phải lúc nào nó cũng đúng**
 
-* Vốn hóa của vàng đã quá cao ở thời điểm hiện tại (hơn 13 nghìn 969 tỉ đô)
+Vàng thường có xu hướng tăng khi sức mua của đồng tiền yếu đi. Vì khi đó, nhiều người mua vàng để bảo toàn giá trị tài sản của họ nên sẽ đẩy giá vàng tăng cao. Tuy nhiên điều này không phải lúc nào cũng xảy ra
+
+Có những giai đoạn mà lạm phát khá cao tuy nhiên giá vàng không hề tăng mạnh, thậm chí còn giảm sâu. Do đó vàng không phải là một tài sản trú ẩn ổn định.
+
+Một vấn đề nữa là vàng là tài sản biến động nên bất kỳ ai mua vàng sai thời điểm đều sẽ phải chịu lỗ trong thời gian khá dài chứ không hề bảo toàn giá trị đồng tiền của họ.
+
+
+
+## 3. Vốn hóa của vàng đã quá cao ở thời điểm hiện tại (hơn 13 nghìn 969 tỉ đô)
 * Giá vàng Việt Nam cao gần gấp đôi giá vàng thế giới
 * Có thể mua vàng vật lý (thanh khoản kém hơn) hoặc vàng điện tử
 * Những yếu tố tác động tới giá vàng: lạm phát, FED fund rate
