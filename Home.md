@@ -2,5 +2,5 @@ Welcome to the personal-finance wiki!
 
 Choose your language:
 
-English
+English /n
 Tiếng Việt
