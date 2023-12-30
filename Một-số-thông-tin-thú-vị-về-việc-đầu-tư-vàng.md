@@ -1,6 +1,6 @@
-Chú thích: **1 ounce vàng = 8,29426 chỉ vàng = 0,829426 lượng vàng = 0,829426 cây vàng**
+**Chú thích:** 1 ounce vàng = 8,29426 chỉ vàng = 0,829426 lượng vàng = 0,829426 cây vàng
 
-* Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ
+**1. Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ**
 
 Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce. Và nếu như mua vàng tích trữ ở thời điểm đó thì đến những năm 2000, giá vàng chỉ loanh quanh ở mức 200 - 350 đô 1 ounce. Tức là đã lỗ khoảng gấp 3 lần so với lúc mua.
 
