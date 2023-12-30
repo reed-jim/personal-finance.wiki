@@ -1,8 +1,12 @@
 Chú thích: **1 ounce vàng = 8,29426 chỉ vàng = 0,829426 lượng vàng = 0,829426 cây vàng**
 
 * Mua vàng từ những năm 80 thì đến những năm 2000 sẽ lỗ
-Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce
 
+Vàng từng lập đỉnh vào ngày 1 tháng 1 năm 1980 với mức giá là 873 đô 1 ounce. Và nếu như mua vàng tích trữ ở thời điểm đó thì đến những năm 2000, giá vàng chỉ loanh quanh ở mức 200 - 350 đô 1 ounce. Tức là đã lỗ khoảng gấp 3 lần so với lúc mua.
+
+Dưới đây là ảnh đồ thị giá vàng giai đoạn đó
+
+![image](https://github.com/reed-jim/personal-finance/assets/93082035/95ec60f6-69a3-4a64-ad5a-995e09df88bf)
 
 * Vàng được coi là tài sản trú ẩn lạm phát, nhưng thực tế không phải lúc nào nó cũng đúng
 
