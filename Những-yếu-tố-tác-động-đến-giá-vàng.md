@@ -1,7 +1,7 @@
 Những yếu tố tác động đến giá vàng
 
 ## Tin tức
-Những thông tin như Nonfarm Payroll (thu nhập lao động Mỹ trừ ngành nông nghiệp, công chức), họp FOMC (tổ chức 8 lần/năm của FED), CPI, PPI, tỉ lệ thất nghiệp
+Những thông tin như Nonfarm Payroll (thay đổi về số việc làm của lao động Mỹ trừ ngành nông nghiệp, phi lợi nhuận, quân sự,...), họp FOMC (tổ chức 8 lần/năm của FED), CPI, PPI, tỉ lệ thất nghiệp
 
 Thông tin ở Mỹ tác động mạnh nhất đến giá vàng, tất cả tin tức ở các nước còn lại tác động rất hạn chế
 
