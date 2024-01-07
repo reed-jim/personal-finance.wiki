@@ -26,8 +26,13 @@ Việc đầu tư vào các loại tài sản có vốn hóa cao thường chỉ
 
 Hiện nay, Bitcoin với vốn hóa thấp hơn rất nhiều đang thu hút nhiều nhà đầu tư hơn
 
-## 4. Giá vàng Việt Nam cao gần gấp đôi giá vàng thế giới
+## 4. Giá vàng Việt Nam có lúc cao hơn so với thế giới lên tới 20 triệu 1 cây
 ## 5. Có thể mua vàng vật lý (thanh khoản kém hơn) hoặc vàng điện tử
+
+Mua vàng vật lý phải chịu khoản chênh lệch lớn và tốn chi phí bảo quản
+
+Mua vàng điện tử có rủi ro lớn hơn nhưng spread không cao, phí cũng cực thấp
+
 ## 6. Những yếu tố tác động tới giá vàng: lạm phát, FED fund rate
 ## 7. Vàng đang ở gần đỉnh lịch sử → KHÔNG nên đầu tư vàng lúc này. Không phải bởi vì vàng sẽ không tăng nữa. Mà là vì giá hiện tại đã quá cao nên rủi ro cũng cao và khi có lời thì cũng không nhiều → tỉ lệ R:R là rất thấp
 ## 8. Vàng đang ở mức giá đã bị cản lại rất nhiều lần trong quá khứ (vùng kháng cự rất mạnh)
