@@ -12,10 +12,14 @@ Chào mừng đến với trang của tôi
 
 6. Crypto
 
-6. Các kiến thức kinh tế, tài chính quan trọng
+7. ETFs
 
-7. Lạm phát
+8. Chỉ số (ví dụ: S&P 500, VNIndex...)
 
-8. Lãi suất
+9. Các kiến thức kinh tế, tài chính quan trọng
+
+10. Lạm phát
+
+11. Lãi suất
 
 **Còn tiếp...**
