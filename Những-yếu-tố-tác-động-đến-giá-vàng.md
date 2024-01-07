@@ -1,0 +1,1 @@
+Những yếu tố tác động đến giá vàng
