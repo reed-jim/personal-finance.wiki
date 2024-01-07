@@ -1,0 +1,1 @@
+Có nên đầu tư vàng thời điểm này
