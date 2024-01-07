@@ -8,7 +8,7 @@ Chào mừng đến với trang của tôi
 
 4. Trái phiếu
 
-5. Bất động sản
+5. Bất động sản (cần nhiều kiến thức, chỉ riêng phân tích kĩ thuật là không đủ)
 
 6. Crypto
 
